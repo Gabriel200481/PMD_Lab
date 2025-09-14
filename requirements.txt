@@ -1,0 +1,5 @@
+python-dotenv
+github
+requests
+pandas
+numpy
